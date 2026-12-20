@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "fl1",
+      "name": {
+        "de": "Stories und Aufgaben",
+        "en": "Stories and tasks"
+      }
+    },
+    {
+      "id": "fl2",
+      "name": {
+        "de": "Epics",
+        "en": "Epics"
+      }
+    },
+    {
+      "id": "fl3",
+      "name": {
+        "de": "Produktziele und Initiativen",
+        "en": "Product goals and initiatives"
+      }
+    }
+  ],
+  "defaults": {
+    "goal": "fl3"
+  },
+  "categories": [
+    {
+      "id": "start",
+      "name": {
+        "de": "Einstieg",
+        "en": "Getting started"
+      }
+    },
+    {
+      "id": "import",
+      "name": {
+        "de": "Listenimport",
+        "en": "List import"
+      }
+    },
+    {
+      "id": "uebergabe",
+      "name": {
+        "de": "Übergabe",
+        "en": "Handover"
+      }
+    },
+    {
+      "id": "rueckblick",
+      "name": {
+        "de": "Nachverfolgung",
+        "en": "Follow-up"
+      }
+    }
+  ],
+  "releases": [
+    {
+      "id": "pilot",
+      "name": {
+        "de": "Pilot",
+        "en": "Pilot"
+      },
+      "targetDate": "2026-12-11",
+      "status": "released",
+      "goal": {
+        "de": "Eigene Aufgaben direkt anlegen.",
+        "en": "Create a first task directly."
+      }
+    },
+    {
+      "id": "team",
+      "name": {
+        "de": "Teamstart 1.0",
+        "en": "Teamstart 1.0"
+      },
+      "targetDate": "2027-01-15",
+      "status": "active",
+      "goal": {
+        "de": "Den Einstieg vereinfachen und Aufgaben verbindlich übergeben.",
+        "en": "Simplify onboarding and handovers."
+      }
+    },
+    {
+      "id": "plus",
+      "name": {
+        "de": "Teamstart 1.1",
+        "en": "Teamstart 1.1"
+      },
+      "targetDate": "2027-02-26",
+      "status": "planned",
+      "goal": {
+        "de": "Fehlende Zusagen rechtzeitig sichtbar machen.",
+        "en": "Show pending handovers in time."
+      }
+    }
+  ]
+}

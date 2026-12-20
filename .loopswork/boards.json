@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "boards": [
+    {
+      "id": "default",
+      "name": {
+        "de": "Teamstart",
+        "en": "Teamstart"
+      },
+      "columns": [
+        {
+          "id": "backlog",
+          "name": {
+            "de": "Backlog",
+            "en": "Backlog"
+          },
+          "active": false,
+          "wipLimit": null,
+          "required": []
+        },
+        {
+          "id": "specification",
+          "name": {
+            "de": "Spezifikation",
+            "en": "Specification"
+          },
+          "active": true,
+          "wipLimit": 6,
+          "required": []
+        },
+        {
+          "id": "planning",
+          "name": {
+            "de": "Planung",
+            "en": "Planning"
+          },
+          "active": true,
+          "wipLimit": 6,
+          "required": []
+        },
+        {
+          "id": "in-progress",
+          "name": {
+            "de": "Umsetzung",
+            "en": "Implementation"
+          },
+          "active": true,
+          "wipLimit": 8,
+          "required": []
+        },
+        {
+          "id": "review",
+          "name": {
+            "de": "Review",
+            "en": "Review"
+          },
+          "active": true,
+          "review": true,
+          "wipLimit": 7,
+          "required": []
+        },
+        {
+          "id": "release",
+          "name": {
+            "de": "Release",
+            "en": "Release"
+          },
+          "active": true,
+          "wipLimit": 3,
+          "required": []
+        },
+        {
+          "id": "done",
+          "name": {
+            "de": "Abgeschlossen",
+            "en": "Completed"
+          },
+          "active": false,
+          "wipLimit": null,
+          "required": []
+        }
+      ],
+      "commitmentColumn": "in-progress"
+    }
+  ],
+  "loopMetrics": {
+    "build": [
+      "wip",
+      "review",
+      "blocked",
+      "delivered"
+    ],
+    "value": [
+      "assessed",
+      "success",
+      "pending",
+      "overdue"
+    ],
+    "learning": [
+      "learned",
+      "open",
+      "implemented",
+      "checked"
+    ]
+  }
+}

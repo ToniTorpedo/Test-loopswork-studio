@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "entries": [
+    {
+      "kind": "product",
+      "title": "Produktvision",
+      "path": "VISION.md"
+    },
+    {
+      "kind": "product",
+      "title": "Produktstrategie",
+      "path": "STRATEGY.md"
+    },
+    {
+      "kind": "domain",
+      "title": "Review und Messregeln",
+      "path": "README.md"
+    },
+    {
+      "kind": "configuration",
+      "title": "Workflow",
+      "path": ".loopswork/boards.json"
+    },
+    {
+      "kind": "configuration",
+      "title": "Kategorien und Releases",
+      "path": ".loopswork/planning.json"
+    },
+    {
+      "kind": "rules",
+      "title": "Abnahmeregeln",
+      "path": ".loopswork/harness/README.md"
+    },
+    {
+      "kind": "prompt",
+      "title": "Eine Übergabe prüfen",
+      "path": ".loopswork/harness/prompts/review.md",
+      "version": 1
+    }
+  ],
+  "required": [
+    "product",
+    "domain",
+    "configuration",
+    "rules",
+    "prompt"
+  ]
+}
