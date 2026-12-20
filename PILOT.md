@@ -21,7 +21,9 @@ pnpm install --frozen-lockfile --ignore-scripts
 pnpm run validate
 ```
 
-Der Workflow läuft nur bei einem Push auf den Pilotzweig. Für jede Zeile der folgenden Tabelle sollen am aktuellen Commit sowohl `CSV preview tests` als auch `OpenSpec strict` erfolgreich sein. Der erste Job prüft Verhalten, der zweite die Struktur der Spezifikation. Diese Pilotregel ändert keine Repository-Regeln.
+Der Workflow läuft nur bei einem Push auf den Pilotzweig. Für jede Zeile der folgenden Tabelle sollen am aktuellen Commit sowohl `CSV preview tests` als auch `OpenSpec strict` erfolgreich sein. Der erste Job prüft Verhalten, der zweite die Struktur der Spezifikation und die Archivierung in einer temporären Kopie. Diese Pilotregel ändert keine Repository-Regeln.
+
+Die erste Archivprobe ergab einen Platzhalter für den Zweck der neuen Fähigkeit. Deshalb enthält die Delta-Spezifikation den Zweck ausdrücklich. Nach dem probeweisen Archivieren müssen die Hauptspezifikation und alle fünf Szenarien erhalten sein.
 
 | Szenario und gleichnamiger Test | Beobachtung |
 | --- | --- |

@@ -1,3 +1,7 @@
+## Purpose
+
+Vor einem CSV-Import lässt sich die erste Zeile lokal prüfen. Bei einer leeren oder unlesbaren Datei kann die Person sofort eine andere Datei auswählen.
+
 ## ADDED Requirements
 
 ### Requirement: Leere CSV erkennen

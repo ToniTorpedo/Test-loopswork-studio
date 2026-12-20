@@ -40,3 +40,15 @@ jobs:
       - run: pnpm install --frozen-lockfile --ignore-scripts
       - run: pnpm exec openspec --version
       - run: pnpm run validate
+      - name: Validate archive in a temporary copy
+        shell: bash
+        run: |
+          set -euo pipefail
+          scratch="$(mktemp -d)"
+          cp -R openspec package.json "$scratch/"
+          cli="$GITHUB_WORKSPACE/node_modules/.bin/openspec"
+          cd "$scratch"
+          "$cli" archive guard-empty-csv --yes
+          "$cli" validate csv-preview --type spec --strict --no-interactive
+          "$cli" validate --archived --strict --no-interactive
+          test "$(grep -c '^#### Scenario: ' openspec/specs/csv-preview/spec.md)" -eq 5
