@@ -20,17 +20,7 @@
     ]
   },
   "version": 1,
-  "policyDefaults": {
-    "review": {
-      "version": 2,
-      "profile": "full-human",
-      "minimum": {
-        "high": "full-human"
-      },
-      "overrides": [],
-      "allowFullAI": false
-    }
-  },
+  "policyDefaults": {},
   "boards": [
     {
       "id": "default",
