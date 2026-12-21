@@ -54,6 +54,34 @@
         "de": "Nachverfolgung",
         "en": "Follow-up"
       }
+    },
+    {
+      "id": "c-d28569c0",
+      "name": {
+        "de": "Z10 · Training",
+        "en": "Z10 · Training"
+      }
+    },
+    {
+      "id": "c-9a92010f",
+      "name": {
+        "de": "Z10 · Motivation",
+        "en": "Z10 · Motivation"
+      }
+    },
+    {
+      "id": "c-38ef7345",
+      "name": {
+        "de": "Z10 · Statistiken",
+        "en": "Z10 · Statistics"
+      }
+    },
+    {
+      "id": "c-91cd6304",
+      "name": {
+        "de": "Z10 · Einstellungen",
+        "en": "Z10 · Settings"
+      }
     }
   ],
   "releases": [
