@@ -129,21 +129,24 @@
       "name": {
         "de": "Z10 · 1.0 – Erstes Badge",
         "en": "Z10 · 1.0 – First badge"
-      }
+      },
+      "targetDate": "2027-01-31"
     },
     {
       "id": "r-1c877ed0",
       "name": {
         "de": "Z10 · 1.1 – Badge-Galerie",
         "en": "Z10 · 1.1 – Badge gallery"
-      }
+      },
+      "targetDate": "2027-02-28"
     },
     {
       "id": "r-84b588dd",
       "name": {
         "de": "Z10 · 1.2 – Trainingsserien",
         "en": "Z10 · 1.2 – Training streaks"
-      }
+      },
+      "targetDate": "2027-03-31"
     }
   ]
 }
