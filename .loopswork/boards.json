@@ -1,26 +1,5 @@
 {
-  "loopMetrics": {
-    "build": [
-      "wip",
-      "review",
-      "blocked",
-      "delivered"
-    ],
-    "value": [
-      "assessed",
-      "success",
-      "pending",
-      "overdue"
-    ],
-    "learning": [
-      "learned",
-      "open",
-      "implemented",
-      "checked"
-    ]
-  },
   "version": 1,
-  "policyDefaults": {},
   "boards": [
     {
       "id": "default",
@@ -103,5 +82,25 @@
       ],
       "commitmentColumn": "in-progress"
     }
-  ]
+  ],
+  "loopMetrics": {
+    "build": [
+      "wip",
+      "review",
+      "blocked",
+      "delivered"
+    ],
+    "value": [
+      "assessed",
+      "success",
+      "pending",
+      "overdue"
+    ],
+    "learning": [
+      "learned",
+      "open",
+      "implemented",
+      "checked"
+    ]
+  }
 }
