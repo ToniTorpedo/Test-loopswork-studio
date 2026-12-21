@@ -1,0 +1,12 @@
+{
+  "name": "csv-preview-pilot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate": "openspec validate guard-empty-csv --strict --no-interactive"
+  },
+  "devDependencies": {
+    "@fission-ai/openspec": "2.4.1"
+  }
+}
