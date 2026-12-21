@@ -1,4 +1,24 @@
 {
+  "loopMetrics": {
+    "build": [
+      "wip",
+      "review",
+      "blocked",
+      "delivered"
+    ],
+    "value": [
+      "assessed",
+      "success",
+      "pending",
+      "overdue"
+    ],
+    "learning": [
+      "learned",
+      "open",
+      "implemented",
+      "checked"
+    ]
+  },
   "version": 1,
   "boards": [
     {
@@ -26,7 +46,10 @@
           },
           "active": true,
           "wipLimit": 6,
-          "required": []
+          "required": [],
+          "policy": {
+            "autonomy": "A1"
+          }
         },
         {
           "id": "planning",
@@ -82,25 +105,5 @@
       ],
       "commitmentColumn": "in-progress"
     }
-  ],
-  "loopMetrics": {
-    "build": [
-      "wip",
-      "review",
-      "blocked",
-      "delivered"
-    ],
-    "value": [
-      "assessed",
-      "success",
-      "pending",
-      "overdue"
-    ],
-    "learning": [
-      "learned",
-      "open",
-      "implemented",
-      "checked"
-    ]
-  }
+  ]
 }
