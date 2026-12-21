@@ -42,3 +42,7 @@ Bei der Aktivierung zählt nur die erste selbst angelegte oder importierte Aufga
 [Planung](.loopswork/planning.json) definiert FL3 für Ziele und Initiativen, FL2 für Epics und FL1 für die operative Arbeit. Das [Board](.loopswork/boards.json) trennt Upstream und Downstream beim Wechsel in die Umsetzung. Das [Harness](.loopswork/harness.json) enthält [Prüfregeln](.loopswork/harness/README.md) und einen [Review-Prompt](.loopswork/harness/prompts/review.md).
 
 Für den Strategieabgleich in einem neuen Studio-Kontext dieses Repository als Quelle auswählen, beide Dateien vergleichen und die GitHub-Version importieren. Die englischen Abschnittsnamen in VISION.md und STRATEGY.md ermöglichen die Zuordnung zu den einzelnen Formularfeldern.
+
+## [AUDIT-Z10-261221] US-01 {#audit-z10-badge}
+
+Beim ersten bestätigten Abschluss erhält das Konto genau einmal das Badge „Erstes Training“. Abbrüche zählen nicht. Wiederholte Ereignisse verändern den Vergabezeitpunkt nicht.
