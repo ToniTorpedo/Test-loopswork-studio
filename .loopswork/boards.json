@@ -46,10 +46,7 @@
           },
           "active": true,
           "wipLimit": 6,
-          "required": [],
-          "policy": {
-            "autonomy": "A1"
-          }
+          "required": []
         },
         {
           "id": "planning",
