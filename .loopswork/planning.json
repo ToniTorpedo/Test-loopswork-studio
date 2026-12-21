@@ -123,6 +123,27 @@
         "de": "Fehlende Zusagen rechtzeitig sichtbar machen.",
         "en": "Show pending handovers in time."
       }
+    },
+    {
+      "id": "r-06eeff80",
+      "name": {
+        "de": "Z10 · 1.0 – Erstes Badge",
+        "en": "Z10 · 1.0 – First badge"
+      }
+    },
+    {
+      "id": "r-1c877ed0",
+      "name": {
+        "de": "Z10 · 1.1 – Badge-Galerie",
+        "en": "Z10 · 1.1 – Badge gallery"
+      }
+    },
+    {
+      "id": "r-84b588dd",
+      "name": {
+        "de": "Z10 · 1.2 – Trainingsserien",
+        "en": "Z10 · 1.2 – Training streaks"
+      }
     }
   ]
 }
